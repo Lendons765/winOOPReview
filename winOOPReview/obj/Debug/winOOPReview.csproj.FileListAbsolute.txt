@@ -1,0 +1,11 @@
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\bin\Debug\winOOPReview.exe.config
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\bin\Debug\winOOPReview.exe
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\bin\Debug\winOOPReview.pdb
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\obj\Debug\winOOPReview.csproj.AssemblyReference.cache
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\obj\Debug\winOOPReview.Form1.resources
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\obj\Debug\winOOPReview.Properties.Resources.resources
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\obj\Debug\winOOPReview.csproj.GenerateResource.cache
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\obj\Debug\winOOPReview.csproj.CoreCompileInputs.cache
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\obj\Debug\winOOPReview.exe
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\obj\Debug\winOOPReview.pdb
+C:\Users\zz127\Desktop\winOOPReview\winOOPReview\winOOPReview\obj\Debug\winOOPReview.Menu.resources

@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|c:\\users\\zz127\\desktop\\winoopreview\\winoopreview\\winoopreview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|solutionrelative:winoopreview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|c:\\users\\zz127\\desktop\\winoopreview\\winoopreview\\winoopreview\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|solutionrelative:winoopreview\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winoopreview\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|solutionrelative:winoopreview\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|c:\\users\\zz127\\desktop\\winoopreview\\winoopreview\\winoopreview\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|solutionrelative:winoopreview\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|c:\\users\\zz127\\desktop\\winoopreview\\winoopreview\\winoopreview\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|solutionrelative:winoopreview\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winoopreview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|solutionrelative:winoopreview\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winoopreview\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|solutionrelative:winoopreview\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winoopreview\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124BD9D0-72AE-4D9E-8354-8DFAF7D3A90F}|winOOPReview\\winOOPReview.csproj|solutionrelative:winoopreview\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Form1.resx",
+              "RelativeDocumentMoniker": "winOOPReview\\Form1.resx",
+              "ToolTip": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Form1.resx",
+              "RelativeToolTip": "winOOPReview\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-14T00:38:20.132Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Form1.cs",
+              "RelativeDocumentMoniker": "winOOPReview\\Form1.cs",
+              "ToolTip": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Form1.cs [Design]",
+              "RelativeToolTip": "winOOPReview\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T01:28:53.875Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Square.cs",
+              "DocumentMoniker": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Square.cs",
+              "RelativeDocumentMoniker": "winOOPReview\\Square.cs",
+              "ToolTip": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Square.cs",
+              "RelativeToolTip": "winOOPReview\\Square.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T00:19:33.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Shape.cs",
+              "RelativeDocumentMoniker": "winOOPReview\\Shape.cs",
+              "ToolTip": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Shape.cs",
+              "RelativeToolTip": "winOOPReview\\Shape.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T00:45:38.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Rectangle.cs",
+              "RelativeDocumentMoniker": "winOOPReview\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Rectangle.cs",
+              "RelativeToolTip": "winOOPReview\\Rectangle.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T00:19:21.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Menu.cs",
+              "RelativeDocumentMoniker": "winOOPReview\\Menu.cs",
+              "ToolTip": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Menu.cs",
+              "RelativeToolTip": "winOOPReview\\Menu.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwBgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T01:19:31.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Form1.cs",
+              "RelativeDocumentMoniker": "winOOPReview\\Form1.cs",
+              "ToolTip": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Form1.cs",
+              "RelativeToolTip": "winOOPReview\\Form1.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwv3UAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T00:40:41.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "winOOPReview\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\zz127\\Desktop\\winOOPReview\\winOOPReview\\winOOPReview\\Form1.Designer.cs",
+              "RelativeToolTip": "winOOPReview\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-14T00:35:47.143Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
